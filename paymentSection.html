@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Section</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background-color: white;
+        }
+
+        nav {
+            border: none;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ------------- NavBar ---------------  -->
+    <nav>
+        <div class="brandImg">
+            <img class="brandOne" src="image/brandImg.png" alt="">
+            <p class="brandTwo">airnew</p>
+        </div>
+
+        <div class="navFlx">
+
+            <div class="navLink">
+                <div class="activeFlx">
+                    <a class="active" href="index.html">Home</a>
+                    <img class="activeLine" src="image/activeLine.png" alt="" width="">
+                </div>
+                <a href="products.html">Products</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="blogs.html">Blogs</a>
+                <a href="contact.html">Contact us</a>
+                <a href="about.html">About us</a>
+            </div>
+
+            <div class="Navsearch">
+                <p>Search</p>
+                <img src="image/search.png" alt="">
+            </div>
+        </div>
+
+        <div class="register2">
+            <img id="myAccountBtn" src="image/myaccount.png" alt="myAccounts" width="90">
+            <a href="wishList.html"><img src="image/wish.png" alt="" width="35"></a>
+            <a href="cart.html"><img src="image/cart.png" alt="" width="35"></a>
+            <img id="bellBtn" src="image/bell.png" alt="" width="30">
+        </div>
+    </nav>
+
+    <!-- ----------------myAccountBox-------------------- -->
+
+    <div id="myAccountBox" class="myAccount">
+        <h2>My Accounts</h2><br>
+        <div class="myaccountLine"></div>
+        <br>
+
+        <a href="myaccount.html">
+            <p>Account Information</p>
+        </a>
+        <a href="invoice.html">
+            <p>My Order</p>
+        </a>
+        <a href="trackorder.html">
+            <p>Tracking order</p>
+        </a>
+        <a href="password.html">
+            <p>Password Manager</p>
+        </a>
+        <a href="logout.html">
+            <p>Logout</p>
+        </a>
+    </div>
+
+    <!-- ---notification----- -->
+    <div class="notification">
+        <div class="notiFlx">
+            <p>🛒 Sales & Offers Notifications</p><br>
+            <img id="closeNoti" src="image/close.png" alt="" width="20">
+        </div>
+
+        <p>🔥 Big Offer: Grab your AirPad today with up to 30% OFF</p>
+        <p>🕒 Hurry! Limited-time deal on AirPad products.</p>
+        <p>🛍 Your cart is waiting – don’t miss out on your AirPad.</p>
+
+    </div>
+
+    <!-- choose -->
+
+    <div class="choose">
+        <p><b>Payment Section</b></p>
+    </div>
+    <br><br><br>
+
+    <div class="checkoutFlx">
+        <img class="checkRed" src="image/checkImg.png" alt="">
+
+        <div class="checkProduct">
+
+            <p><b>Product</b></p><br>
+            <p>Airpad Pro Earband</p><br>
+            <p><b>Date</b></p><br>
+            <p>22 August 2025</p><br>
+            <p><b>Price</b></p><br>
+            <p class="green">$29</p>
+        </div>
+
+        <!-- /* ----------Order--------------- */ -->
+
+        <div class="checkOutorder">
+
+            <h2>Order Summary</h2><br>
+
+            <hr class="orderLine"><br>
+
+            <div class="checkOutorderFlx">
+                <p>Items</p>
+                <p>1</p>
+            </div>
+
+            <div class="checkOutorderFlx">
+                <p><b>Subtotal</b></p>
+                <p>$31</p>
+            </div>
+
+            <div class="checkOutorderFlx">
+                <p><b>Shipping</b></p>
+                <p>$.00.0</p>
+            </div>
+
+            <div class="checkOutorderFlx">
+                <p><b>Taxes</b></p>
+                <p>$.00.0</p>
+            </div>
+
+            <div class="checkOutorderFlx">
+                <p><b>Coupen Discount</b></p>
+                <p>$.200</p>
+            </div>
+
+            <hr class="orderLine"><br>
+
+            <div class="checkOutorderFlx">
+                <p><b>Total</b></p>
+                <p class="green">$29</p>
+            </div>
+
+            <!-- <a class="checkout1" href="checkout.html">Proceed to Pay</a> -->
+
+        </div>
+    </div>
+    <br><br>
+
+    <div class="payment">
+        <img src="image/payment1.png" alt="">
+    </div>
+
+    <!-- ---Upi PopUp--- -->
+
+    <div class="payment1">
+
+        <div class="payment-title">
+            Payment <span class="arrow">˄</span>
+        </div>
+
+        <label class="pay-option">
+            <input type="radio" name="pay">
+            <span class="radio"></span>
+            <span class="text">Google Pay</span>
+            <img src="image/gpay.png" alt="" width="50">
+        </label>
+
+        <label class="pay-option">
+            <input type="radio" name="pay">
+            <span class="radio"></span>
+            <span class="text">Phone Pay</span>
+            <img src="image/phonepe.png" alt="" width="50">
+        </label>
+
+        <label class="pay-option">
+            <input type="radio" name="pay">
+            <span class="radio"></span>
+            <span class="text">Paytm</span>
+            <img src="image/paytm.png" alt="" width="50">
+        </label>
+
+        <button class="ok-btn">Ok</button>
+
+    </div>
+
+    <!-- ---Login PopUp--- -->
+
+    <div class="gpay-card">
+
+        <div class="gpay-left">
+            <label>Name :</label>
+            <input type="text" id="name">
+
+            <label class="upi-label">Enter UPI ID</label>
+            <input type="text" id="upi">
+
+            <button class="proceed-btn">Proceed</button>
+        </div>
+
+        <div class="gpay-right">
+            <img src="image/gpay1.png" class="gpay-logo">
+        </div>
+
+    </div>
+
+    <!-- --PaymentSuccess---- -->
+
+    <img class="paymentSuccess" src="image/paymentSuccess.png" alt="">
+
+    <script>
+        const paymentBtn = document.querySelector(".payment img");
+        const paymentBox = document.querySelector(".payment1");
+        const okBtn = document.querySelector(".ok-btn");
+        const gpayCard = document.querySelector(".gpay-card");
+        const proceedBtn = document.querySelector(".proceed-btn");
+        const paymentSuccess = document.querySelector(".paymentSuccess");
+
+        // 1️⃣ Click payment image → open payment options
+        paymentBtn.addEventListener("click", () => {
+            paymentBox.style.display = "block";
+        });
+
+        // 2️⃣ Click OK → open gpay-card
+        okBtn.addEventListener("click", () => {
+            paymentBox.style.display = "none";
+            gpayCard.style.display = "flex";
+        });
+
+        // 3️⃣ Click Proceed → show success image
+        proceedBtn.addEventListener("click", () => {
+            gpayCard.style.display = "none";
+            paymentSuccess.style.display = "block";
+
+            setTimeout(() => {
+                window.location.href = "invoice.html";
+            }, 1000);
+        });
+
+    </script>
+
+
+
+
+
+
+    <div class="paymentImg">
+        <img src="image/paymentImg.png" alt="">
+    </div>
+    <!-- ----------------footer--------------------- -->
+    <div class="footer">
+
+        <div class="footerflx">
+
+            <div class="brandImg">
+                <img class="brandOne" src="image/brandImg.png" alt="">
+                <p id="brand2">airnew</p>
+            </div>
+
+            <div class="content">
+                <p>Customer service</p>
+                <p>My Account</p>
+                <p>Checkup</p>
+                <p>FAQ</p>
+                <p>Return</p>
+            </div>
+
+            <div class="content">
+                <p>Company</p>
+                <p>About us</p>
+                <p>Blogs</p>
+                <p>Contact us</p>
+                <p>Policy</p>
+            </div>
+
+            <div class="content">
+                <p>Our information</p>
+                <p>Privacy</p>
+                <p>Terms & Condition</p>
+                <p>Customer Feed back</p>
+            </div>
+
+            <div class="content">
+                <p>mobile: 123-456-789</p>
+                <p>Email_Airnew@gmail.com</p>
+                <p>Address : 12,,north city-001</p>
+
+                <div class="social">
+                    <img src="image/whatsapp.png" alt="" width="50">
+                    <img src="image/fb.png" alt="" width="50">
+                    <img src="image/insta.png" alt="" width="50">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="copyRights">
+            <p>© 2025 airnew. co. All rights reserved.</p>
+            <p><b>Terms & Conditions | Privacy Policy</b></p>
+        </div>
+        <br><br>
+
+    </div>
+
+
+    <script>
+        const nameInput = document.getElementById("name");
+        const upiInput = document.getElementById("upi");
+
+        const autoFillData = {
+            name: "David Johnson",
+            upi: "David@hdfc12345"
+        };
+
+        nameInput.addEventListener("focus", function () {
+            if (this.value === "") {
+                this.value = autoFillData.name;
+            }
+        });
+
+        upiInput.addEventListener("focus", function () {
+            if (this.value === "") {
+                this.value = autoFillData.upi;
+            }
+        });
+    </script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
